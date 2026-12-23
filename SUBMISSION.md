@@ -11,7 +11,7 @@
 | Screenshots | `docs/screenshots/` | Included |
 | Deployment config | `Dockerfile`, `render.yaml` | Included; render.yaml is deployed, Dockerfile untested |
 | Live product URL | https://ajaia-docs-t08r.onrender.com | Live |
-| Walkthrough video URL | `walkthrough-video-url.txt` | **Pending** |
+| Walkthrough video URL | `walkthrough-video-url.txt` | Included |
 
 Test accounts: Alice, Bob and Carol (`@example.com`), no password.
 
@@ -21,7 +21,7 @@ Test accounts: Alice, Bob and Carol (`@example.com`), no password.
 delete; `.txt`/`.md`/`.docx` import; view/edit sharing and revocation; conflict
 detection; persistence across restarts with a local database.
 
-**Incomplete:** walkthrough video. No real-time co-editing
+**Incomplete:** No real-time co-editing
 and demo-only sign-in, both by choice.
 
 **Next 2-4 hours:** real sign-in, version history, refresh on remote changes,
