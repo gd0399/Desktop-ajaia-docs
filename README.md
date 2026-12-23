@@ -3,7 +3,7 @@
 A lightweight collaborative document editor: rich-text editing with autosave,
 file import, and per-document sharing.
 
-**Live URL:** _not yet deployed, see "Deploy"_
+**Live URL:** https://ajaia-docs-t08r.onrender.com (first load can take about a minute)
 
 ## Run locally
 
@@ -91,7 +91,7 @@ Use a hosted libSQL database; Turso has a free plan.
 5. Open the URL, run the sharing flow above, and paste the URL at the top of this file.
 
 A free instance takes about a minute to wake after being idle. Tables and seed
-users are created on first start. The hosted-database path has not been tested yet.
+users are created on first start. The live deployment uses Render and Turso.
 
 ## Known limitations
 

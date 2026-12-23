@@ -33,7 +33,7 @@ was a test-setup fault, not an application bug.
 - Screenshots reviewed by the AI.
 - A clean install, build and start in a separate directory.
 
-Not verified: the Docker build, a hosted deployment, a remote Turso database, and
+Live site: Claude checked create, save and sharing; I confirmed data survives a restart. Not verified: the Docker build and
 browsers other than Chromium.
 
 ## Candidate's own review
